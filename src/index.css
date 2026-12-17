@@ -58,8 +58,8 @@
     --shadow-soft: 0 4px 30px hsla(321, 44%, 43%, 0.15);
     --shadow-elevated: 0 20px 60px hsla(0, 0%, 0%, 0.1);
 
-    --font-display: "Lora", sans-serif;
-    --font-body: "Inter", sans-serif;
+    --font-display: "Lora", Georgia, "Times New Roman", serif;
+    --font-body: "Inter", system-ui, "Segoe UI", Roboto, Arial, sans-serif;
   }
 
   .dark {

@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import HeroComponent from "../components/HeroComponent";
 import BlobComponent from "../components/BlobComponent";
 import About from "./About";
@@ -6,6 +7,11 @@ import Career from "./Career";
 import Contact from "./Contact";
 
 const Home = () => {
+  useEffect(() => {
+    const id = window.location.hash.slice(1);
+    if (id) document.getElementById(id)?.scrollIntoView();
+  }, []);
+
   return (
     <>
       <section id="home">

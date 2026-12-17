@@ -14,6 +14,25 @@ html {
   overflow-x: hidden;
 }
 
+#root > section {
+  width: 100%;
+}
+
+/* Keep anchor targets clear of the fixed nav */
+#about,
+#services,
+#career {
+  scroll-margin-top: 4rem;
+}
+
+#contact {
+  scroll-margin-top: 1.5rem;
+}
+
+#contact-end {
+  scroll-margin-top: 6.5rem;
+}
+
 *,
 *::before,
 *::after {
@@ -57,7 +76,7 @@ body {
 }
 
 h1 {
-  font-family: "Lora", sans-serif;
+  font-family: "Lora", Georgia, "Times New Roman", serif;
   font-size: 2rem;
   font-weight: 500;
   text-transform: uppercase;
@@ -66,7 +85,7 @@ h1 {
 }
 
 h2 {
-  font-family: "Lora", sans-serif;
+  font-family: "Lora", Georgia, "Times New Roman", serif;
   font-size: 3rem;
   font-weight: 500;
   text-transform: uppercase;
@@ -80,7 +99,7 @@ h3 {
 }
 
 h4 {
-  font-family: "Lora", sans-serif;
+  font-family: "Lora", Georgia, "Times New Roman", serif;
   font-size: 2rem;
   font-weight: 100s;
   text-transform: uppercase;
@@ -89,7 +108,7 @@ h4 {
 }
 
 h5 {
-  font-family: "Lora", sans-serif;
+  font-family: "Lora", Georgia, "Times New Roman", serif;
   font-size: 1.5rem;
   font-weight: 100;
   text-transform: uppercase;
@@ -128,7 +147,7 @@ ol {
 }
 
 .subtitle {
-  font-family: "Lora", sans-serif;
+  font-family: "Lora", Georgia, "Times New Roman", serif;
   /* font-style: italic; */
   font-size: 1.5rem;
   font-weight: 400;
@@ -137,7 +156,7 @@ ol {
 }
 
 .smaller-subtitle {
-  font-family: "Lora", sans-serif;
+  font-family: "Lora", Georgia, "Times New Roman", serif;
   font-style: italic;
   font-size: 1.3rem;
   font-weight: 200;
@@ -156,7 +175,7 @@ ol {
 }
 
 .btn-secondary {
-  font-family: "Lora", sans-serif;
+  font-family: "Lora", Georgia, "Times New Roman", serif;
   font-size: 1rem;
   font-weight: 500;
   text-transform: uppercase;

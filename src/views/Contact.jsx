@@ -7,9 +7,9 @@ import Footer from "../components/Footer";
 const Contact = () => {
   return (
     <>
+      <ContactSection />
       <FAQ />
       <Whistleblower />
-      <ContactSection />
       <Dataskydd />
       <Footer />
     </>

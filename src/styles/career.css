@@ -92,3 +92,43 @@
     padding-inline: 0.75rem;
   }
 }
+
+/* -------------------- CAREER BUTTONS -------------------- */
+
+.career-btn-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.career-btn-row .btn-secondary {
+  margin-top: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.career-jobs-btn {
+  background-color: hsl(321 44% 43%);
+  color: #fff;
+}
+
+.career-jobs-btn:hover {
+  background-color: transparent;
+  color: hsl(321 44% 43%);
+}
+
+@media (max-width: 640px) {
+  .career-btn-row {
+    flex-direction: column;
+  }
+
+  .career-btn-row .btn-secondary {
+    width: 100%;
+    max-width: none;
+  }
+}

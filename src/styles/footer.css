@@ -1,6 +1,5 @@
 .footer {
-  width: 100vw;
-  margin-left: calc(50% - 50vw);
+  width: 100%;
   box-sizing: border-box;
   padding: 3rem max(5vw, calc((100vw - 1500px) / 2)) 2rem;
   background-color: rgb(50 40 49);
@@ -35,7 +34,7 @@
 }
 
 .footer-logo {
-  font-family: "Lora", sans-serif;
+  font-family: "Lora", Georgia, "Times New Roman", serif;
   font-size: 1.5rem;
   font-weight: 600;
   letter-spacing: 0.2rem;

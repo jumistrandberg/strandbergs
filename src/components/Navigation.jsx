@@ -18,6 +18,12 @@ const Navigation = () => {
     setIsOpen(false);
   };
 
+  const goHome = (e) => {
+    e.preventDefault();
+    closeMenu();
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   // Show background/navigation styling after scrolling
   useEffect(() => {
     const handleScroll = () => {
@@ -33,8 +39,14 @@ const Navigation = () => {
 
   // Detect which section is currently visible
   useEffect(() => {
-    const sections = document.querySelectorAll("section[id]");
+    // Only the sections that have a nav link (inner sections like
+    // #contact-end must not steal the highlight).
+    const sections = links
+      .map(({ to }) => document.getElementById(to.substring(1)))
+      .filter(Boolean);
 
+    // A thin band across the middle of the viewport: tall sections
+    // (like Kontakt) can never reach a 30% visibility threshold.
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -44,7 +56,8 @@ const Navigation = () => {
         });
       },
       {
-        threshold: 0.3,
+        rootMargin: "-45% 0px -50% 0px",
+        threshold: 0,
       },
     );
 
@@ -64,7 +77,11 @@ const Navigation = () => {
       }`}
     >
       <div className="nav-container">
-        <h1>Strandbergs</h1>
+        <h1>
+          <a href="#home" className="nav-brand" onClick={goHome}>
+            Strandbergs
+          </a>
+        </h1>
 
         <button
           className={`nav-toggle ${isOpen ? "is-active" : ""}`}

@@ -94,8 +94,13 @@ const HeroBlobs = () => {
   // separation between yin and yang — capped so they rest near the sides, not off-screen
   const separation = eased * (isMobile ? 30 : isTablet ? 36 : 42);
 
-  const yinOffsetY = eased * (isMobile ? 34 : isTablet ? 32 : 28);
-  const yangOffsetY = eased * (isMobile ? 30 : isTablet ? 24 : -12);
+  // In the hero the blob rests a little below centre so it never sits on top
+  // of the headline on short/scaled laptop screens; fades out while scrolling.
+  const heroDrop = isMobile ? 0 : 14 * (1 - eased);
+
+  const yinOffsetY = heroDrop + eased * (isMobile ? 34 : isTablet ? 32 : 28);
+  const yangOffsetY =
+    heroDrop + eased * (isMobile ? 30 : isTablet ? 24 : -12);
 
   // grows into soft floating blobs
   const scale = 1 - eased * 0.05 + eased * 0.45;
