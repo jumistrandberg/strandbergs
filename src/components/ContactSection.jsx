@@ -1,5 +1,6 @@
 import { ArrowIcon, HeartIcon, TargetIcon } from "./Icons";
-import "../styles/contact.css"
+import SiteImage from "./SiteImage";
+import "../styles/contact.css";
 
 const ContactSection = () => {
   return (
@@ -31,6 +32,7 @@ const ContactSection = () => {
         <div className="contact-team-container">
           <p className="subtitle">vårt team</p>
           <div className="team-card">
+            <SiteImage slot="teamAnne" aspect="1 / 1" round className="team-avatar" />
             <h5>Anne Strandberg</h5>
             <p className="smaller-subtitle">VD</p>
             <hr />
@@ -39,6 +41,7 @@ const ContactSection = () => {
             <p>Svenska, English</p>
           </div>
           <div className="team-card">
+            <SiteImage slot="teamSuzanne" aspect="1 / 1" round className="team-avatar" />
             <h5>Suzanne Abbod</h5>
             <p className="smaller-subtitle">Verksamhetschef</p>
             <hr />
@@ -47,6 +50,7 @@ const ContactSection = () => {
             <p>Svenska, English, عربي</p>
           </div>
           <div className="team-card">
+            <SiteImage slot="teamGitte" aspect="1 / 1" round className="team-avatar" />
             <h5>Gitte Hoffmann</h5>
             <p className="smaller-subtitle">Koordinator</p>
             <hr />
@@ -55,6 +59,7 @@ const ContactSection = () => {
             <p>Svenska, English, Dansk</p>
           </div>
           <div className="team-card">
+            <SiteImage slot="teamEdita" aspect="1 / 1" round className="team-avatar" />
             <h5>Edita Hromdzic</h5>
             <p className="smaller-subtitle">Lön- och ekonomiansvarig</p>
             <hr />
@@ -63,6 +68,7 @@ const ContactSection = () => {
             <p>Svenska, engelska</p>
           </div>
           <div className="team-card">
+            <SiteImage slot="teamSuzana" aspect="1 / 1" round className="team-avatar" />
             <h5>Suzana Kulisic</h5>
             <p className="smaller-subtitle">Redovisningskonsult</p>
             <hr />

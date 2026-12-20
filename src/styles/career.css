@@ -132,3 +132,81 @@
     max-width: none;
   }
 }
+
+
+/* -------------------- CAREER IMAGE + RIKTATID -------------------- */
+
+.career-image {
+  margin-top: 1.5rem;
+  /* fill the column so it lines up with the text on the right */
+  flex: 1 1 auto;
+  min-height: 12rem;
+  aspect-ratio: auto !important;
+}
+
+@media (min-width: 769px) {
+  .career-container {
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 768px) {
+  .career-image {
+    flex: none;
+    aspect-ratio: 16 / 9 !important;
+  }
+}
+
+.riktatid-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 3rem;
+  margin: 3rem 0 1rem;
+  padding: clamp(1.25rem, 3vw, 2.5rem);
+
+  border: 1px solid hsl(321 30% 80%);
+  border-radius: 1.5rem;
+  background-color: rgb(229 223 236 / 0.6);
+}
+
+.riktatid-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.riktatid-text h5,
+.riktatid-text p {
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+.riktatid-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.riktatid-list li {
+  padding: 0.35rem 0.9rem;
+  border: 1px solid hsl(321 44% 43%);
+  border-radius: 2rem;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.4;
+  color: hsl(321 44% 43%);
+}
+
+@media (max-width: 768px) {
+  .riktatid-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+    margin-top: 2rem;
+  }
+}

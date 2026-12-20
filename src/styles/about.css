@@ -390,3 +390,16 @@ ol li {
     height: 24px;
   }
 }
+
+
+/* -------------------- ABOUT BANNER -------------------- */
+
+.about-banner {
+  margin-top: 1rem;
+}
+
+@media (max-width: 640px) {
+  .about-banner {
+    aspect-ratio: 16 / 9 !important;
+  }
+}

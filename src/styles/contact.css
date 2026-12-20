@@ -107,6 +107,18 @@
   background-color: rgb(255 255 255 / 0.04);
 }
 
+.team-avatar {
+  background: transparent;
+  width: 4.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.team-card .site-image-placeholder {
+  color: #f3c9e0;
+  background: rgb(255 255 255 / 0.08);
+  border-color: rgb(243 201 224 / 0.5);
+}
+
 .team-card h5 {
   margin: 0;
   font-weight: 600;

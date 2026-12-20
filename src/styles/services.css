@@ -202,3 +202,162 @@
     padding-inline: 0.75rem;
   }
 }
+
+/* -------------------- CARDS WITH IMAGES -------------------- */
+
+.grid-box-wide {
+  grid-column: 1 / -1;
+}
+
+/* -------------------- FEATURED: VI TALAR DITT SPRÅK -------------------- */
+
+.grid-box.language-card {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 3rem;
+  padding: clamp(1.75rem, 4vw, 3.5rem);
+
+  border: none;
+  border-radius: 1.5rem;
+  background: var(--gradient-brand);
+  box-shadow: 0 24px 60px hsl(321 44% 43% / 0.35);
+  position: relative;
+  overflow: hidden;
+}
+
+/* soft decorative circles */
+.grid-box.language-card::before,
+.grid-box.language-card::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+  background: rgb(255 255 255 / 0.08);
+}
+
+.grid-box.language-card::before {
+  width: 22rem;
+  height: 22rem;
+  top: -9rem;
+  right: -6rem;
+}
+
+.grid-box.language-card::after {
+  width: 12rem;
+  height: 12rem;
+  bottom: -5rem;
+  left: -3rem;
+}
+
+.language-card-text,
+.language-card-image {
+  position: relative;
+  z-index: 1;
+}
+
+.language-card-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  min-width: 0;
+}
+
+.grid-box .language-title {
+  margin: 0;
+  width: 100%;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.2vw, 3.5rem);
+  font-weight: 500;
+  line-height: 1.1;
+  letter-spacing: 0.1rem;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.language-title span {
+  color: #fbd9ec;
+}
+
+.grid-box.language-card .language-lead {
+  margin: 0;
+  font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+  line-height: 1.7;
+  color: #fff;
+}
+
+.language-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* speech-bubble chips */
+.language-chips li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  padding: 0.6rem 1.1rem 0.7rem;
+  border: 1px solid rgb(255 255 255 / 0.55);
+  border-radius: 1.25rem 1.25rem 1.25rem 0.3rem;
+  background: rgb(255 255 255 / 0.16);
+  color: #fff;
+  line-height: 1.2;
+}
+
+.language-chips li[dir="rtl"] {
+  border-radius: 1.25rem 1.25rem 0.3rem 1.25rem;
+}
+
+.chip-greeting {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.chip-name {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  letter-spacing: 0.04rem;
+  text-transform: uppercase;
+  color: #fbd9ec;
+}
+
+.language-card .site-image {
+  background: transparent;
+  border-radius: 1.25rem;
+  box-shadow: 0 12px 30px rgb(0 0 0 / 0.2);
+}
+
+.language-card .site-image-placeholder {
+  color: #fff;
+  background: rgb(255 255 255 / 0.14);
+  border-color: rgb(255 255 255 / 0.6);
+}
+
+/* Tablet / mobile */
+@media (max-width: 900px) {
+  .grid-box.language-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .grid-box-wide {
+    grid-column: auto;
+  }
+
+  .grid-box.language-card {
+    border-radius: 1.25rem;
+  }
+
+  .language-chips li {
+    flex: 1 1 calc(50% - 0.75rem);
+  }
+}

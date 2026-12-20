@@ -2,6 +2,7 @@ import "../styles/about.css";
 import "../App.css";
 import { useFadeInOnScroll } from "../hooks/useFadeInOnScroll";
 import { ArrowIcon, HeartIcon, TargetIcon } from "./Icons";
+import SiteImage from "./SiteImage";
 
 const scrollToContact = () => {
   document.getElementById("contact-end")?.scrollIntoView({ behavior: "smooth" });
@@ -50,6 +51,8 @@ const AboutSection = () => {
               </div>
             </div>
           </div>
+
+          <SiteImage slot="aboutBanner" aspect="21 / 9" className="about-banner" />
 
           <hr />
 

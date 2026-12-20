@@ -1,6 +1,6 @@
 import "../styles/services.css";
 import "../App.css";
-import { ArrowIcon, HeartIcon, TargetIcon } from "./Icons";
+import SiteImage from "./SiteImage";
 
 const ServicesSection = () => {
   return (
@@ -36,7 +36,48 @@ const ServicesSection = () => {
       </div>
 
       <div className="grid-container">
+        <div className="grid-box language-card">
+          <div className="language-card-text">
+            <h3 className="language-title">
+              Vi talar <span>ditt språk</span>
+            </h3>
+            <p className="language-lead">
+              Att kunna uttrycka sig är a och o för att få rätt hjälp. Vårt team
+              talar bland annat svenska, engelska, arabiska och serbokroatiska
+              så att du kan uttrycka precis det du menar på ditt språk.
+            </p>
+            <ul className="language-chips" aria-label="Språk vi talar">
+              <li lang="sv">
+                <span className="chip-greeting">Hej</span>
+                <span className="chip-name">Svenska</span>
+              </li>
+              <li lang="en">
+                <span className="chip-greeting">Hello</span>
+                <span className="chip-name">Engelska</span>
+              </li>
+              <li lang="ar" dir="rtl">
+                <span className="chip-greeting">مرحبا</span>
+                <span className="chip-name" lang="sv" dir="ltr">
+                  Arabiska
+                </span>
+              </li>
+              <li lang="sr-Latn">
+                <span className="chip-greeting">Zdravo</span>
+                <span className="chip-name" lang="sv">
+                  Serbokroatiska
+                </span>
+              </li>
+            </ul>
+          </div>
+          <SiteImage
+            slot="servicesLanguage"
+            aspect="4 / 3"
+            className="language-card-image"
+          />
+        </div>
+
         <div className="grid-box">
+          <SiteImage slot="servicesAssistans" aspect="16 / 10" />
           <h5>Personlig assistans</h5>
           <p>
             Vi tar det fulla arbetsgivaransvaret och ser till att dina
@@ -46,6 +87,7 @@ const ServicesSection = () => {
           </p>
         </div>
         <div className="grid-box">
+          <SiteImage slot="servicesLegal" aspect="16 / 10" />
           <h5>Juridisk rådgivning</h5>
           <p>
             Våra jurister hjälper dig kostnadsfritt med ansökan,
@@ -53,21 +95,14 @@ const ServicesSection = () => {
             mer begripligt och finns där vid din sida genom hela processen.
           </p>
         </div>
-        <div className="grid-box">
+        <div className="grid-box grid-box-wide">
+          <SiteImage slot="servicesSwitch" aspect="24 / 7" />
           <h5>Byta assistansbolag</h5>
           <p>
             Funderar du på att byta anordnare? Vi lyssnar på dina önskemål och
             klurar ut dina alternativ. Vi tar hand om allt det praktiska och ser
             till att du får en smidig övergång till oss. Vi finns där för dig
             hela vägen.
-          </p>
-        </div>
-        <div className="grid-box">
-          <h5>Vi talar ditt språk</h5>
-          <p>
-            Att kunna uttrycka sig är a och o för att få rätt hjälp. Vårt team
-            talar bland annat svenska, engelska, arabiska och serbokroatiska så
-            att du kan uttrycka precis det du menar på ditt språk.
           </p>
         </div>
       </div>
